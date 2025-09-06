@@ -1,0 +1,103 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello", "Hey", "Good morning", "Good evening"],
+      "responses": ["Hello! How can I help you?", "Hi there! What can I do for you?", "Hey! How may I assist you today?"]
+    },
+    {
+      "tag": "admission",
+      "patterns": ["Tell me about admission", "Admission process", "How to get admission","admission psit","psit admission"],
+      "responses": ["Admission is based on merit and entrance tests.", "You can get admission through entrance exams or based on merit."]
+    },
+    {
+      "tag": "courses",
+      "patterns": ["Which courses are available", "Tell me about your programs", "Available courses","course","program","courses psit","psit courses","course psit","psit course"],
+      "responses": ["We offer B.Tech, M.Tech, MBA, and MCA programs.", "Our programs include B.Tech, M.Tech, MBA, and MCA."]
+    },
+    {
+      "tag": "fees_btech",
+      "patterns": ["What is the fee structure for B.Tech", "Tell me the B.Tech fees", "How much does B.Tech cost?","b tech","btech","b.tech","B.Tech"],
+      "responses": ["Fees per year for B.Tech is approximately 180300 INR."]
+    },
+    {
+      "tag": "fees_mba",
+      "patterns": ["What is the fee structure for MBA", "Tell me the MBA fees", "How much does MBA cost?","mba","MBA"],
+      "responses": ["Fees per year for MBA is approximately 160300 INR."]
+    },
+    {
+      "tag": "fees_mtech",
+      "patterns": ["What is the fee structure for M.Tech", "Tell me the M.Tech fees", "How much does M.Tech cost?","m tech fees","mtech"],
+      "responses": ["Fees per year for M.Tech is approximately 180300 INR."]
+    },
+    {
+      "tag": "fees_mca",
+      "patterns": ["What is the fee structure for MCA", "Tell me the MCA fees", "How much does MCA cost?","mca","MCA"],
+      "responses": ["Fees per year for MCA is approximately 150300 INR."]
+    },
+    {
+      "tag": "helpline",
+      "patterns": ["What is the helpline number", "Tell me the helpline number", "Helpline contact","helpline","Helpline"],
+      "responses": ["The helpline number is 7670998888."]
+    },
+    {
+      "tag": "location psit",
+      "patterns": ["Where is the college located", "College location", "Address of the college","location psit","psit location","address","location"],
+      "responses": ["The college is located in kanpur, Uttar Pradesh, India."]
+    },
+    {
+      "tag": "why_college",
+      "patterns": ["Why this college", "What is special about this college?", "Why should I choose this college?"],
+      "responses": ["This college has a great reputation, experienced faculty, and excellent placement opportunities."]
+    },
+    {
+      "tag": "infrastructure",
+      "patterns": ["Tell me about the infrastructure", "What facilities are available?", "Campus facilities","infrastructure","infrastructure psit","psit infrastructure"],
+      "responses": ["The college has a modern campus with state-of-the-art facilities, including libraries, laboratories, and sports complexes."]
+    },
+    {
+      "tag": "placements",
+      "patterns": ["How are the placements", "Tell me about placements", "Placement statistics","placement","placements"],
+      "responses": ["The college has a strong placement record with many top companies recruiting our students every year."]
+    },
+    {
+      "tag":"fees fee",
+      "patterns":["What is the fee structure","Tell me about fees","Fees details","fee","fees","Fee","Fees","FEES"],
+      "responses":["The fee structure varies by program. For example, B.Tech is approximately 180300 INR per year, MBA is 160300 INR per year, M.Tech is 180300 INR per year, and MCA is 150300 INR per year."]
+    },
+    {
+      "tag": "about_college",
+      "patterns": ["Tell me about the college", "What is the college?", "Information about the college","college"],
+      "responses": ["PSIT is a premier institution offering quality education in various fields."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you", "Goodbye","bye","BYE"],
+      "responses": ["Goodbye!", "See you later!", "Have a great day!"]
+    },
+    {
+      "tag": "eligibility",
+      "patterns": ["Who is eligible for admission", "What are the eligibility criteria?", "How can I check my eligibility?","eligible","eligibility","eligibility criteria"],
+      "responses": ["The minimum eligibility criteria include 60% marks in 10+2 for undergraduate programs and a relevant bachelor's degree for postgraduate programs."]
+    },
+    {
+      "tag":"hostel",
+      "patterns":["Do you have hostel facilities","Is there a hostel?","Tell me about hostel","hostel"],
+      "responses":["Yes, we have separate hostels for boys and girls which provide a comfortable living environment and its cost is approximately 100000 INR per year."]
+    },
+    {
+      "tag":"bus facility",
+      "patterns":["Is there a bus facility","Do you provide bus service?","Tell me about bus facility","bus"],
+      "responses":["Yes, we provide bus facilities for students covering major routes in the city and it costs INR 40000 per year"]
+    },
+    {"tag":"faculty",
+    "patterns":["Tell me about faculty","How are the teachers?","Faculty details","teacher","faculty"],
+    "responses":["Our faculty members are highly qualified and experienced in their respective fields."]
+    },
+    {
+      "tag": "fallback",
+      "patterns": [],
+      "responses": ["Sorry, I didn’t understand that. Could you rephrase?", "I’m not sure about that. Please try asking differently."]
+    }
+  ]
+}
